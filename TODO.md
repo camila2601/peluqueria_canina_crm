@@ -1,0 +1,4 @@
+- [x] Actualizar inventario al registrar venta en VENTAS/registrar_venta.php
+- [x] Agregar generación de PDF de factura después de la venta
+- [x] Modificar mensaje de éxito para incluir enlace de descarga de PDF
+- [ ] Probar el proceso de venta completo
